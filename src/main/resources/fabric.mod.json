@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fakemace",
+  "version": "${version}",
+  "name": "Fake Mace",
+  "description": "Klientowa, fejkowa buława z fejkowymi enchantami. Widoczna tylko dla Ciebie.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.fakemace.FakeMaceClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
